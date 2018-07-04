@@ -1,6 +1,2 @@
-- Getting Started
-  - [Introduction](/)
-  - [Usages](usages.md)
-  - Installation
-    - [Atom](installation.md)
-    - [VS Code](vscode-installation.md)
+- [Home](https://github.com/ericcsinger/ECS.WindowsGeneric/wiki)
+
