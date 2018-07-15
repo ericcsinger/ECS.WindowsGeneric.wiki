@@ -33,4 +33,4 @@ Get-content c:\AllSIDS.txt | Convert-ECSSIDToAccount
 ```
 
 # Error handling:
-Rather than throwing on a failed lookup, I'll simply write an error to the shell and update the attempted lookup values with the following string "Account lookup failed".  In the future I may update the error handling to throw instead of simply writing an error.  I did this so that anylooks you're doing can continue.
+Rather than throwing on a failed lookup, I'll simply write an error to the shell and update the attempted lookup values with the following string "SID lookup failed".  In the future I may update the error handling to throw instead of simply writing an error.  I did this so that anylooks you're doing can continue.
