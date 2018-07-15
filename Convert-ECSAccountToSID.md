@@ -17,21 +17,27 @@ This parameter support pipeline input as well as multi-value objects.
 
 This is an example of converting a single account.
 
-`Convert-ECSAccountToSID -AccountName "AccountName"`
+```Powershell
+Convert-ECSAccountToSID -AccountName "AccountName"
 
-`Convert-ECSAccountToSID -AccountName "Domain\AccountName"`
+Convert-ECSAccountToSID -AccountName "Domain\AccountName"
 
-`Convert-ECSAccountToSID -AccountName "AccountName@Domain.com"`
-    
+Convert-ECSAccountToSID -AccountName "AccountName@Domain.com"
+```    
+
 This example uses an array of objects
 
-`$AllAccounts = Get-content c:\AllAccounts.txt`
+```Powershell
+$AllAccounts = Get-content c:\AllAccounts.txt
 
-`Convert-ECSAccountToSID -AccountName $AllAccounts`
+Convert-ECSAccountToSID -AccountName $AllAccounts
+```
 
 This example uses is from a pipeline
 
-`Get-content c:\AllAccounts.txt | Convert-ECSAccountToSID `
+```Powershell
+Get-content c:\AllAccounts.txt | Convert-ECSAccountToSID
+```
 
 # Error handling:
 Rather than throwing on a failed lookup, I'll simply write an error to the shell and update the attempted lookup values with the following string "Account lookup failed".  In the future I may update the error handling to throw instead of simply writing an error.  I did this so that anylooks you're doing can continue.
