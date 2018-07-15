@@ -19,8 +19,10 @@ This is an example of converting a single account.
     
 This example uses an array of objects
 
-`$AllSIDS = Get-content c:\AllSIDS.txt
-Convert-ECSSIDToAccount -SID $AllSIDS`
+```Powershell
+$AllSIDS = Get-content c:\AllSIDS.txt
+Convert-ECSSIDToAccount -SID $AllSIDS
+```
 
 This example uses is from a pipeline
 
