@@ -14,9 +14,10 @@ This parameter will work for both Active Directory and local PC resolution.
 # Examples:
 
 This is an example of converting a single account.
+```Powershell
+Convert-ECSSIDToAccount -SID "S-1-5-21-3917423434342070-3434343434-65034343434228590"
+```
 
-`Convert-ECSSIDToAccount -SID "S-1-5-21-3917423434342070-3434343434-65034343434228590"`
-    
 This example uses an array of objects
 
 ```Powershell
