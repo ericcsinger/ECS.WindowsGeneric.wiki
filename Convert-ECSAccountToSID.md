@@ -1,1 +1,34 @@
-More to come
+# Introduction:
+As the name implies, Convert-ECSAccountToSID is a function that takes the friendly name of an account, and retrieves the SID.  The primary reason I wrote this function, was in support of my ECS.LocalGPO modules.  There are several cases where I need to convert an account to SID and vice versa.  
+
+# Parameters:
+
+## AccountName:
+This parameter can be in the format of the following.
+* Name
+* Domain\Name
+* Name@domain.com
+
+This parameter will also work for local account resolution, so long as it's fully qualified.  Should you not fully qualify the account name, if the same name exists in both Active Directory and the local account, Active Directory will be retrieved by default.
+
+This parameter support pipeline input as well as multi-value objects.
+
+# Examples:
+
+This is an example of converting a single account.
+
+`Convert-ECSAccountToSID -AccountName "AccountName"`
+
+`Convert-ECSAccountToSID -AccountName "Domain\AccountName"`
+
+`Convert-ECSAccountToSID -AccountName "AccountName@Domain.com"`
+    
+This example uses an array of objects
+
+`$AllAccounts = Get-content c:\AllAccounts.txt`
+
+`Convert-ECSAccountToSID -AccountName $AllAccounts`
+
+This example uses is from a pipeline
+
+`Get-content c:\AllAccounts.txt | Convert-ECSAccountToSID `
