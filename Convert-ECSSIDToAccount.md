@@ -14,6 +14,7 @@ This parameter will work for both Active Directory and local PC resolution.
 # Examples:
 
 This is an example of converting a single account.
+
 ```Powershell
 Convert-ECSSIDToAccount -SID "S-1-5-21-3917423434342070-3434343434-65034343434228590"
 ```
@@ -27,7 +28,9 @@ Convert-ECSSIDToAccount -SID $AllSIDS
 
 This example uses is from a pipeline
 
-`Get-content c:\AllSIDS.txt | Convert-ECSSIDToAccount  `
+```Powershell
+Get-content c:\AllSIDS.txt | Convert-ECSSIDToAccount
+```
 
 # Error handling:
 Rather than throwing on a failed lookup, I'll simply write an error to the shell and update the attempted lookup values with the following string "Account lookup failed".  In the future I may update the error handling to throw instead of simply writing an error.  I did this so that anylooks you're doing can continue.
