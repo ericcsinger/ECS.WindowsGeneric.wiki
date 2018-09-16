@@ -21,10 +21,14 @@ The easiest way to access this module is to retrieve it from the Powershell publ
 If you only want to install this module or update this module, use the following:
 
 **Install Module:**
-`Install-Module -Name ECS.WindowsGeneric`
+```Powershell
+Install-Module -Name ECS.WindowsGeneric
+```
 
 **Upgrade and existing module:**
-`Update-Module -Name ECS.WindowsGeneric`
+```Powershell
+Update-Module -Name ECS.WindowsGeneric
+```
 
 # Contributions:
 Presuming someone wants to help make this module better, by all means it's appreciated.    Feel free to submit a pull request, and if everything checks out, I'll commit it, and also provide credit for your contributions.
